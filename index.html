@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUUN.J Inspired - Contact</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+
+    <header>
+        <div class="logo">JUUN.J <span class="accent">/ ARCHIVE</span></div>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link">COLLECTIONS</a></li>
+                <li><a href="#" class="nav-link">ABOUT</a></li>
+                <li><a href="#" class="nav-link active">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="menu-trigger">MENU</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 class="hero-title">
+                <div class="line">GET</div>
+                <div class="line">IN <span class="outline">TOUCH</span></div>
+            </h1>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-info">
+                <div class="info-block">
+                    <h3>EMAIL</h3>
+                    <p><a href="mailto:info@juunj-archive.com">INFO@JUUNJ-ARCHIVE.COM</a></p>
+                    <p><a href="mailto:press@juunj-archive.com">PRESS@JUUNJ-ARCHIVE.COM</a></p>
+                </div>
+
+                <div class="info-block">
+                    <h3>STUDIO</h3>
+                    <p>SEOUL, KOREA</p>
+                    <p>GANGNAM-GU, DOSAN-DAERO</p>
+                    <p>+82 2 1234 5678</p>
+                </div>
+
+                <div class="socials">
+                    <a href="#">INSTAGRAM</a>
+                    <a href="#">FACEBOOK</a>
+                    <a href="#">TWITTER</a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">NAME</label>
+                        <input type="text" id="name" name="name" required placeholder="YOUR NAME">
+                        <div class="line-animate"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required placeholder="YOUR EMAIL ADDRESS">
+                        <div class="line-animate"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">SUBJECT</label>
+                        <select id="subject" name="subject">
+                            <option value="general">GENERAL INQUIRY</option>
+                            <option value="press">PRESS / COLLAB</option>
+                            <option value="order">ORDER SUPPORT</option>
+                        </select>
+                        <div class="line-animate"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">MESSAGE</label>
+                        <textarea id="message" name="message" rows="4" required
+                            placeholder="WRITE YOUR MESSAGE HERE"></textarea>
+                        <div class="line-animate"></div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>SEND MESSAGE</span>
+                        <div class="btn-fill"></div>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-left">© 2026 JUUN.J ARCHIVE</div>
+        <div class="footer-right">PRIVACY POLICY / TERMS</div>
+    </footer>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
